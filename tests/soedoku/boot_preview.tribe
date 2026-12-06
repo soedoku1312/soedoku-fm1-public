@@ -1,0 +1,24 @@
+splash
+shot frame00.png
+wait 20
+shot frame01.png
+wait 20
+shot frame02.png
+wait 20
+shot frame03.png
+wait 20
+shot frame04.png
+wait 20
+shot frame05.png
+wait 20
+shot frame06.png
+wait 20
+shot frame07.png
+wait 20
+shot frame08.png
+wait 20
+shot frame09.png
+wait 20
+shot frame10.png
+wait 800
+shot main.png

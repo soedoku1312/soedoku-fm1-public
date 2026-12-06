@@ -1,0 +1,19 @@
+wait 50
+tap FX
+turn K1 2
+turn K2 24
+shot channel.png
+tap OCT+
+shot sends.png
+press FX
+wait 500
+release FX
+turn K1 7
+turn K2 20
+shot master.png
+tap GLO
+shot session.png
+turn K3 -1
+shot about.png
+turn K3 -1
+shot system.png

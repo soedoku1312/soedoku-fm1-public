@@ -1,0 +1,63 @@
+# DEV 0.25: Global categories and Master FX pages; preserve original numerical assertions.
+tap GLO
+expect view 3
+tap OCT+
+turn K2 1
+expectvol 90
+press FX
+wait 500
+release FX
+expect view 7
+# Master page 2: DJ filter and resonance
+tap OCT+
+expectdj 0 64
+turn K1 -5
+expectdj 0 54
+turn K2 4
+expectdj 1 48
+# Master pages 3 and 4: send FX 1 and 2
+tap OCT+
+expectfxtype 0 1
+tap OCT+
+expectfxtype 1 0
+turn K1 1
+expectfxtype 1 2
+turn K1 -1
+expectfxtype 1 0
+turn K1 -1
+expectfxtype 1 16
+turn K1 1
+expectfxtype 1 0
+turn K2 1
+expectfxamt 1 102
+turn K3 1
+expectfxpar 1 66
+shot glo_fx2.png
+tap OCT-
+turn K3 5
+expectfxpar 0 60
+turn K2 -3
+expectfxamt 0 94
+turn K1 1
+expectfxtype 0 2
+shot glo_fx1.png
+# Global / Controls / MASTER; return to Audio for volume
+tap GLO
+tap OCT+
+turn K2 1
+expectknob 0 1
+tap OCT-
+turn K2 -10
+expectvol 70
+# Master page 5: compressor threshold
+press FX
+wait 500
+release FX
+expect view 7
+tap OCT+
+tap OCT+
+tap OCT+
+tap OCT+
+turn K1 -10
+expectcomp 0 75
+shot glo_comp.png

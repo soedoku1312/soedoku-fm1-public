@@ -1,0 +1,16 @@
+build/
+.DS_Store
+__pycache__/
+*.o
+# Personal backups and vendor tooling must stay local.
+*.fwsc
+fm1-*.bin
+fm1-*.json
+backups/
+*.tar.xz
+AC79-SDK/
+AC79-minimal.zip
+jieli-toolchain/
+
+# Local full-flash project archives (never commit)
+SOEDOKU Projects/

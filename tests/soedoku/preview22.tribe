@@ -1,0 +1,20 @@
+wait 100
+tap SEL
+key b5 down
+key b5 up
+wait 100
+press SEL
+wait 500
+release SEL
+wait 150
+shot presets-022.png
+turn K1 2
+wait 100
+shot presets-selected-022.png
+tap HOME
+tap FX
+wait 100
+shot channel-022.png
+tap GLO
+wait 100
+shot global-022.png

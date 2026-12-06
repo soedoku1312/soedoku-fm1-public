@@ -1,0 +1,658 @@
+# Legacy families: original and new preset rows, and forward wrap.
+tap SEL
+tapkey b0
+# WAREHOUSE
+press SEL
+turn PRESET 1
+release SEL
+expectpar 0 0 78
+expectpar 0 1 40
+expectpar 0 2 78
+expectpar 0 3 58
+expectpar 0 4 87
+expectpar 0 5 12
+expectpar 0 6 81
+expectpar 0 7 69
+expectpar 0 8 62
+expectpar 0 9 55
+expectpar 0 10 0
+expectpar 0 11 20
+expectpar 0 12 0
+expectpar 0 13 62
+# CONCRETE
+press SEL
+turn PRESET 1
+release SEL
+expectpar 0 0 90
+expectpar 0 1 44
+expectpar 0 2 65
+expectpar 0 3 84
+expectpar 0 4 93
+expectpar 0 5 15
+expectpar 0 6 78
+expectpar 0 7 78
+expectpar 0 8 60
+expectpar 0 9 55
+expectpar 0 10 0
+expectpar 0 11 30
+expectpar 0 12 10
+expectpar 0 13 62
+# BUNKER THUD
+press SEL
+turn PRESET 1
+release SEL
+expectpar 0 0 62
+expectpar 0 1 28
+expectpar 0 2 95
+expectpar 0 3 32
+expectpar 0 4 55
+expectpar 0 5 5
+expectpar 0 6 72
+expectpar 0 7 48
+expectpar 0 8 64
+expectpar 0 9 28
+expectpar 0 10 0
+expectpar 0 11 16
+expectpar 0 12 0
+expectpar 0 13 60
+# RAGGA KICK
+press SEL
+turn PRESET 1
+release SEL
+expectpar 0 0 60
+expectpar 0 1 53
+expectpar 0 2 54
+expectpar 0 3 46
+expectpar 0 4 74
+expectpar 0 5 28
+expectpar 0 6 83
+expectpar 0 7 60
+expectpar 0 8 62
+expectpar 0 9 24
+expectpar 0 10 0
+expectpar 0 11 12
+expectpar 0 12 9
+expectpar 0 13 55
+# REDLINE
+press SEL
+turn PRESET 1
+release SEL
+expectpar 0 0 92
+expectpar 0 1 45
+expectpar 0 2 81
+expectpar 0 3 78
+expectpar 0 4 102
+expectpar 0 5 20
+expectpar 0 6 96
+expectpar 0 7 85
+expectpar 0 8 65
+expectpar 0 9 55
+expectpar 0 10 0
+expectpar 0 11 24
+expectpar 0 12 0
+expectpar 0 13 62
+# WAREHOUSE
+press SEL
+turn PRESET 1
+release SEL
+expectpar 0 0 78
+expectpar 0 1 40
+expectpar 0 2 78
+expectpar 0 3 58
+expectpar 0 4 87
+expectpar 0 5 12
+expectpar 0 6 81
+expectpar 0 7 69
+expectpar 0 8 62
+expectpar 0 9 55
+expectpar 0 10 0
+expectpar 0 11 20
+expectpar 0 12 0
+expectpar 0 13 62
+tapkey b6
+# FREEPARTY
+press SEL
+turn PRESET 1
+release SEL
+expectpar 6 0 40
+expectpar 6 1 72
+expectpar 6 2 78
+expectpar 6 3 45
+expectpar 6 4 22
+expectpar 6 5 55
+expectpar 6 6 85
+expectpar 6 7 58
+expectpar 6 8 22
+expectpar 6 9 57
+expectpar 6 10 81
+expectpar 6 11 56
+expectpar 6 12 22
+expectpar 6 13 0
+expectpar 6 14 45
+# RIG CRUSH
+press SEL
+turn PRESET 1
+release SEL
+expectpar 6 0 44
+expectpar 6 1 66
+expectpar 6 2 100
+expectpar 6 3 35
+expectpar 6 4 32
+expectpar 6 5 64
+expectpar 6 6 95
+expectpar 6 7 65
+expectpar 6 8 35
+expectpar 6 9 60
+expectpar 6 10 100
+expectpar 6 11 70
+expectpar 6 12 19
+expectpar 6 13 14
+expectpar 6 14 55
+# IRON KICK
+press SEL
+turn PRESET 1
+release SEL
+expectpar 6 0 35
+expectpar 6 1 59
+expectpar 6 2 86
+expectpar 6 3 35
+expectpar 6 4 38
+expectpar 6 5 77
+expectpar 6 6 92
+expectpar 6 7 66
+expectpar 6 8 33
+expectpar 6 9 49
+expectpar 6 10 92
+expectpar 6 11 65
+expectpar 6 12 21
+expectpar 6 13 12
+expectpar 6 14 54
+# BASS CANNON
+press SEL
+turn PRESET 1
+release SEL
+expectpar 6 0 39
+expectpar 6 1 69
+expectpar 6 2 98
+expectpar 6 3 36
+expectpar 6 4 35
+expectpar 6 5 70
+expectpar 6 6 97
+expectpar 6 7 68
+expectpar 6 8 31
+expectpar 6 9 53
+expectpar 6 10 110
+expectpar 6 11 75
+expectpar 6 12 20
+expectpar 6 13 8
+expectpar 6 14 56
+# FREEPARTY
+press SEL
+turn PRESET 1
+release SEL
+expectpar 6 0 40
+expectpar 6 1 72
+expectpar 6 2 78
+expectpar 6 3 45
+expectpar 6 4 22
+expectpar 6 5 55
+expectpar 6 6 85
+expectpar 6 7 58
+expectpar 6 8 22
+expectpar 6 9 57
+expectpar 6 10 81
+expectpar 6 11 56
+expectpar 6 12 22
+expectpar 6 13 0
+expectpar 6 14 45
+tapkey b5
+# ACID RUST
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 60
+expectpar 5 1 96
+expectpar 5 2 42
+expectpar 5 3 110
+expectpar 5 4 66
+expectpar 5 5 88
+expectpar 5 6 64
+expectpar 5 7 74
+expectpar 5 8 64
+expectpar 5 9 58
+expectpar 5 10 75
+expectpar 5 11 1
+expectpar 5 12 65
+# ACID FRENZY
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 65
+expectpar 5 1 105
+expectpar 5 2 80
+expectpar 5 3 105
+expectpar 5 4 53
+expectpar 5 5 98
+expectpar 5 6 64
+expectpar 5 7 77
+expectpar 5 8 64
+expectpar 5 9 58
+expectpar 5 10 66
+expectpar 5 11 0
+expectpar 5 12 75
+# CONVOY 303
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 39
+expectpar 5 1 75
+expectpar 5 2 60
+expectpar 5 3 104
+expectpar 5 4 64
+expectpar 5 5 88
+expectpar 5 6 64
+expectpar 5 7 72
+expectpar 5 8 64
+expectpar 5 9 35
+expectpar 5 10 40
+expectpar 5 11 1
+expectpar 5 12 80
+# SQUAT 303
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 47
+expectpar 5 1 88
+expectpar 5 2 86
+expectpar 5 3 105
+expectpar 5 4 47
+expectpar 5 5 105
+expectpar 5 6 64
+expectpar 5 7 82
+expectpar 5 8 64
+expectpar 5 9 44
+expectpar 5 10 52
+expectpar 5 11 0
+expectpar 5 12 48
+# FOLD ACID
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 74
+expectpar 5 1 81
+expectpar 5 2 49
+expectpar 5 3 99
+expectpar 5 4 53
+expectpar 5 5 70
+expectpar 5 6 64
+expectpar 5 7 68
+expectpar 5 8 64
+expectpar 5 9 56
+expectpar 5 10 70
+expectpar 5 11 2
+expectpar 5 12 68
+# SUB ACID
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 37
+expectpar 5 1 56
+expectpar 5 2 42
+expectpar 5 3 88
+expectpar 5 4 72
+expectpar 5 5 48
+expectpar 5 6 64
+expectpar 5 7 78
+expectpar 5 8 64
+expectpar 5 9 26
+expectpar 5 10 18
+expectpar 5 11 0
+expectpar 5 12 100
+# TOXIC 303
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 53
+expectpar 5 1 110
+expectpar 5 2 89
+expectpar 5 3 116
+expectpar 5 4 48
+expectpar 5 5 92
+expectpar 5 6 64
+expectpar 5 7 89
+expectpar 5 8 64
+expectpar 5 9 70
+expectpar 5 10 96
+expectpar 5 11 2
+expectpar 5 12 65
+# ACID RUST
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 60
+expectpar 5 1 96
+expectpar 5 2 42
+expectpar 5 3 110
+expectpar 5 4 66
+expectpar 5 5 88
+expectpar 5 6 64
+expectpar 5 7 74
+expectpar 5 8 64
+expectpar 5 9 58
+expectpar 5 10 75
+expectpar 5 11 1
+expectpar 5 12 65
+tapkey b7
+# RAVE STAB
+press SEL
+turn PRESET 1
+release SEL
+expectpar 7 0 79
+expectpar 7 1 48
+expectpar 7 2 18
+expectpar 7 3 58
+expectpar 7 4 2
+expectpar 7 5 40
+expectpar 7 6 64
+expectpar 7 7 3
+expectpar 7 8 45
+expectpar 7 9 38
+expectpar 7 10 24
+expectpar 7 11 72
+expectpar 7 12 48
+expectpar 7 13 34
+expectpar 7 14 40
+expectpar 7 15 0
+expectpar 7 16 64
+expectpar 7 17 0
+# RAVE ALARM
+press SEL
+turn PRESET 1
+release SEL
+expectpar 7 0 82
+expectpar 7 1 58
+expectpar 7 2 30
+expectpar 7 3 90
+expectpar 7 4 2
+expectpar 7 5 65
+expectpar 7 6 64
+expectpar 7 7 8
+expectpar 7 8 66
+expectpar 7 9 95
+expectpar 7 10 50
+expectpar 7 11 54
+expectpar 7 12 76
+expectpar 7 13 45
+expectpar 7 14 62
+expectpar 7 15 20
+expectpar 7 16 64
+expectpar 7 17 1
+# DIRTY HOOVER
+press SEL
+turn PRESET 1
+release SEL
+expectpar 7 0 68
+expectpar 7 1 53
+expectpar 7 2 45
+expectpar 7 3 100
+expectpar 7 4 2
+expectpar 7 5 62
+expectpar 7 6 64
+expectpar 7 7 13
+expectpar 7 8 72
+expectpar 7 9 92
+expectpar 7 10 55
+expectpar 7 11 58
+expectpar 7 12 76
+expectpar 7 13 45
+expectpar 7 14 62
+expectpar 7 15 15
+expectpar 7 16 64
+expectpar 7 17 1
+# TEKNO SIREN
+press SEL
+turn PRESET 1
+release SEL
+expectpar 7 0 91
+expectpar 7 1 65
+expectpar 7 2 68
+expectpar 7 3 75
+expectpar 7 4 2
+expectpar 7 5 25
+expectpar 7 6 64
+expectpar 7 7 29
+expectpar 7 8 60
+expectpar 7 9 110
+expectpar 7 10 52
+expectpar 7 11 59
+expectpar 7 12 82
+expectpar 7 13 30
+expectpar 7 14 35
+expectpar 7 15 55
+expectpar 7 16 75
+expectpar 7 17 0
+# SQUAT BASS
+press SEL
+turn PRESET 1
+release SEL
+expectpar 7 0 42
+expectpar 7 1 37
+expectpar 7 2 24
+expectpar 7 3 28
+expectpar 7 4 1
+expectpar 7 5 100
+expectpar 7 6 64
+expectpar 7 7 2
+expectpar 7 8 54
+expectpar 7 9 82
+expectpar 7 10 24
+expectpar 7 11 32
+expectpar 7 12 55
+expectpar 7 13 53
+expectpar 7 14 32
+expectpar 7 15 0
+expectpar 7 16 64
+expectpar 7 17 0
+# PIXEL LASER
+press SEL
+turn PRESET 1
+release SEL
+expectpar 7 0 80
+expectpar 7 1 72
+expectpar 7 2 48
+expectpar 7 3 82
+expectpar 7 4 2
+expectpar 7 5 44
+expectpar 7 6 64
+expectpar 7 7 22
+expectpar 7 8 62
+expectpar 7 9 85
+expectpar 7 10 40
+expectpar 7 11 70
+expectpar 7 12 68
+expectpar 7 13 30
+expectpar 7 14 25
+expectpar 7 15 35
+expectpar 7 16 64
+expectpar 7 17 1
+# RAVE STAB
+press SEL
+turn PRESET 1
+release SEL
+expectpar 7 0 79
+expectpar 7 1 48
+expectpar 7 2 18
+expectpar 7 3 58
+expectpar 7 4 2
+expectpar 7 5 40
+expectpar 7 6 64
+expectpar 7 7 3
+expectpar 7 8 45
+expectpar 7 9 38
+expectpar 7 10 24
+expectpar 7 11 72
+expectpar 7 12 48
+expectpar 7 13 34
+expectpar 7 14 40
+expectpar 7 15 0
+expectpar 7 16 64
+expectpar 7 17 0
+tapkey b9
+turn K4 -1
+expect eng 30
+turn K4 -1
+expect eng 29
+# FOLD STAB
+press SEL
+turn PRESET 1
+release SEL
+expectpar 9 0 74
+expectpar 9 1 55
+expectpar 9 2 0
+expectpar 9 3 64
+expectpar 9 4 85
+expectpar 9 5 64
+expectpar 9 6 77
+expectpar 9 7 70
+expectpar 9 8 49
+expectpar 9 9 0
+expectpar 9 10 3
+expectpar 9 11 49
+expectpar 9 12 30
+expectpar 9 13 25
+expectpar 9 14 65
+expectpar 9 15 45
+expectpar 9 16 7
+expectpar 9 17 55
+# PIRATE BASS
+press SEL
+turn PRESET 1
+release SEL
+expectpar 9 0 46
+expectpar 9 1 36
+expectpar 9 2 0
+expectpar 9 3 64
+expectpar 9 4 55
+expectpar 9 5 70
+expectpar 9 6 78
+expectpar 9 7 66
+expectpar 9 8 20
+expectpar 9 9 0
+expectpar 9 10 3
+expectpar 9 11 62
+expectpar 9 12 85
+expectpar 9 13 25
+expectpar 9 14 48
+expectpar 9 15 10
+expectpar 9 16 1
+expectpar 9 17 48
+# METAL PULSE
+press SEL
+turn PRESET 1
+release SEL
+expectpar 9 0 82
+expectpar 9 1 49
+expectpar 9 2 2
+expectpar 9 3 82
+expectpar 9 4 112
+expectpar 9 5 35
+expectpar 9 6 80
+expectpar 9 7 83
+expectpar 9 8 33
+expectpar 9 9 0
+expectpar 9 10 5
+expectpar 9 11 51
+expectpar 9 12 70
+expectpar 9 13 35
+expectpar 9 14 50
+expectpar 9 15 24
+expectpar 9 16 4
+expectpar 9 17 54
+# DUST CIRCUIT
+press SEL
+turn PRESET 1
+release SEL
+expectpar 9 0 60
+expectpar 9 1 65
+expectpar 9 2 0
+expectpar 9 3 64
+expectpar 9 4 72
+expectpar 9 5 93
+expectpar 9 6 85
+expectpar 9 7 43
+expectpar 9 8 35
+expectpar 9 9 0
+expectpar 9 10 8
+expectpar 9 11 66
+expectpar 9 12 80
+expectpar 9 13 38
+expectpar 9 14 60
+expectpar 9 15 50
+expectpar 9 16 2
+expectpar 9 17 48
+# DARK SUB
+press SEL
+turn PRESET 1
+release SEL
+expectpar 9 0 38
+expectpar 9 1 28
+expectpar 9 2 0
+expectpar 9 3 64
+expectpar 9 4 18
+expectpar 9 5 64
+expectpar 9 6 68
+expectpar 9 7 62
+expectpar 9 8 14
+expectpar 9 9 0
+expectpar 9 10 3
+expectpar 9 11 70
+expectpar 9 12 105
+expectpar 9 13 24
+expectpar 9 14 35
+expectpar 9 15 0
+expectpar 9 16 1
+expectpar 9 17 40
+# RED FOLDER
+press SEL
+turn PRESET 1
+release SEL
+expectpar 9 0 66
+expectpar 9 1 50
+expectpar 9 2 2
+expectpar 9 3 64
+expectpar 9 4 110
+expectpar 9 5 70
+expectpar 9 6 90
+expectpar 9 7 78
+expectpar 9 8 28
+expectpar 9 9 0
+expectpar 9 10 5
+expectpar 9 11 54
+expectpar 9 12 76
+expectpar 9 13 36
+expectpar 9 14 55
+expectpar 9 15 35
+expectpar 9 16 6
+expectpar 9 17 70
+# FOLD STAB
+press SEL
+turn PRESET 1
+release SEL
+expectpar 9 0 74
+expectpar 9 1 55
+expectpar 9 2 0
+expectpar 9 3 64
+expectpar 9 4 85
+expectpar 9 5 64
+expectpar 9 6 77
+expectpar 9 7 70
+expectpar 9 8 49
+expectpar 9 9 0
+expectpar 9 10 3
+expectpar 9 11 49
+expectpar 9 12 30
+expectpar 9 13 25
+expectpar 9 14 65
+expectpar 9 15 45
+expectpar 9 16 7
+expectpar 9 17 55

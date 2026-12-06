@@ -1,0 +1,10 @@
+press HOME
+wait 500
+release HOME
+expect view 8
+shot library.png
+tapkey w4
+tap SAVE
+shot confirm.png
+tap HOME
+expect view 2

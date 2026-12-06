@@ -1,0 +1,9 @@
+press HOME
+wait 520
+release HOME
+expect view 8
+tapkey w4
+tap EDIT
+shot clear-row.png
+tap SEL
+shot cleared-row.png

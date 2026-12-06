@@ -1,0 +1,2 @@
+# DEV 0.25 quickstart
+See [the English field manual](SOEDOKU-MANUAL-EN.md), [English PDF](SOEDOKU-MANUAL-EN.pdf), [the Dutch manual](HANDLEIDING-SOEDOKU.md), [Dutch PDF](HANDLEIDING-SOEDOKU.pdf) and [release notes](../RELEASE-NOTES-0.25.md). HOME tap = clips, hold = pattern library; SEL tap = mixer, hold = preset browser; FX tap = channel, hold = master; ARP tap = normal, hold = chord. GLO / SYSTEM contains CPU diagnostics. Always back up full flash before an experimental update. Never replace the bootloader as part of this test.

@@ -1,0 +1,12 @@
+tap HOME
+expect view 2
+tap HOME
+expect view 7
+turn K1 25
+shot master1.png
+tap OCT+
+shot master2.png
+tap OCT+
+shot master3.png
+tap HOME
+expect view 2

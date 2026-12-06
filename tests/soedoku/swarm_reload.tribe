@@ -1,0 +1,11 @@
+tapkey b5
+expect eng 30
+expectpar 5 0 5
+expectpar 5 1 85
+expectpar 5 2 110
+expectpar 5 3 95
+expectpar 5 4 75
+expectpar 5 5 15
+expectpar 5 6 85
+expectpar 5 7 90
+expectpar 5 8 48

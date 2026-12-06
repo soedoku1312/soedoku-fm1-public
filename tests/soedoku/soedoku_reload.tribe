@@ -1,0 +1,8 @@
+# Verify persisted native engine parameters and steps on restart.
+expect eng 1
+expect stepon 0
+expectpar 0 0 78
+expectpar 0 4 87
+expectpar 5 0 60
+expectpar 5 1 96
+expectpar 5 11 1

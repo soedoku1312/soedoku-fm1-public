@@ -1,0 +1,24 @@
+wait 100
+tap SEL
+key b5 down
+key b5 up
+wait 100
+press SEL
+wait 500
+release SEL
+wait 150
+shot presets-023.png
+turn K2 1
+wait 100
+shot user-bank-023.png
+turn K2 1
+wait 100
+shot engines-023.png
+tap HOME
+press FX
+wait 500
+release FX
+wait 80
+tap OCT-
+wait 100
+shot performance-023.png

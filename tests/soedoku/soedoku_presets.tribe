@@ -1,0 +1,49 @@
+# Existing steps, engine ID and unrelated controls are preserved.
+expect eng 1
+expect stepon 0
+press SEL
+turn PRESET 1
+release SEL
+expect eng 1
+expect stepon 0
+expectpar 0 0 78
+expectpar 0 4 87
+press SEL
+turn PRESET 1
+release SEL
+press SEL
+turn PRESET 1
+release SEL
+press SEL
+turn PRESET 1
+release SEL
+expectpar 0 0 60
+press SEL
+turn PRESET -1
+release SEL
+press SEL
+turn PRESET -1
+release SEL
+press SEL
+turn PRESET -1
+release SEL
+expectpar 0 0 78
+# Select ACID track, select its first preset.
+tapkey b5
+expect eng 25
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 60
+expectpar 5 1 96
+expectpar 5 11 1
+# Unsupported engine: no changes.
+tapkey b2
+expect eng 10
+press SEL
+turn PRESET 1
+release SEL
+expect eng 10
+# Save everything.
+tap SAVE
+tap SAVE

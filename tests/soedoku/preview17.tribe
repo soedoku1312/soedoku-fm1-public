@@ -1,0 +1,39 @@
+wait 50
+tap HOME
+shot clips.png
+tap SEQ
+shot seq.png
+# choose synth track, then show its available parameters
+key b5 down
+key b5 up
+wait 100
+tap EDIT
+wait 100
+shot edit.png
+tap LFO
+wait 1000
+shot lfo.png
+tap SEL
+wait 100
+shot mix.png
+tap ARP
+turn K1 1
+wait 100
+shot arp.png
+press ARP
+wait 500
+release ARP
+turn K1 7
+turn K2 1
+wait 1000
+shot chord.png
+tap PLAY
+key w4 down
+wait 500
+shot chordplay.png
+key w4 up
+tap PLAY
+tap FX
+shot channel.png
+tap GLO
+shot global.png

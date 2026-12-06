@@ -1,0 +1,32 @@
+tapkey b5
+tap SEL
+turn K4 1
+turn K4 1
+turn K4 1
+turn K4 1
+turn K4 1
+turn K4 1
+expect eng 31
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 64
+expectpar 5 4 100
+expect stepon 0
+tapkey b7
+tap SEL
+turn K4 1
+turn K4 1
+turn K4 1
+turn K4 1
+turn K4 1
+turn K4 1
+expect eng 32
+press SEL
+turn PRESET 1
+release SEL
+expectpar 7 0 91
+expectpar 7 5 120
+expect stepon 0
+tap SAVE
+tap SAVE

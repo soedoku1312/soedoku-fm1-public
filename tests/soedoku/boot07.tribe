@@ -1,0 +1,33 @@
+splash
+wav boot.wav
+shot frame00.png
+wait 60
+shot frame01.png
+wait 60
+shot frame02.png
+wait 60
+shot frame03.png
+wait 60
+shot frame04.png
+wait 60
+shot frame05.png
+wait 60
+shot frame06.png
+wait 60
+shot frame07.png
+wait 60
+shot frame08.png
+wait 60
+shot frame09.png
+wait 60
+shot frame10.png
+wavstop
+wait 750
+shot mix.png
+tap PLAY
+wait 300
+shot mix_play.png
+tap SEQ
+shot seq.png
+tap HOME
+shot song.png

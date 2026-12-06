@@ -1,0 +1,175 @@
+tapkey b5
+tap SEL
+expect eng 25
+turn K4 1
+turn K4 1
+turn K4 1
+turn K4 1
+turn K4 1
+expect eng 30
+# NEON HORNET
+press SEL
+turn PRESET -1
+release SEL
+expectpar 5 0 4
+expectpar 5 1 78
+expectpar 5 2 92
+expectpar 5 3 45
+expectpar 5 4 105
+expectpar 5 5 4
+expectpar 5 6 55
+expectpar 5 7 90
+expectpar 5 8 38
+# ORBIT HAZE
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 5
+expectpar 5 1 32
+expectpar 5 2 12
+expectpar 5 3 30
+expectpar 5 4 100
+expectpar 5 5 35
+expectpar 5 6 85
+expectpar 5 7 110
+expectpar 5 8 75
+# RIG HORNET
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 3
+expectpar 5 1 70
+expectpar 5 2 100
+expectpar 5 3 45
+expectpar 5 4 112
+expectpar 5 5 0
+expectpar 5 6 65
+expectpar 5 7 90
+expectpar 5 8 32
+# SQUAT CHOIR
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 5
+expectpar 5 1 45
+expectpar 5 2 60
+expectpar 5 3 25
+expectpar 5 4 105
+expectpar 5 5 25
+expectpar 5 6 85
+expectpar 5 7 100
+expectpar 5 8 80
+# WAREHOUSE FOG
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 5
+expectpar 5 1 96
+expectpar 5 2 38
+expectpar 5 3 85
+expectpar 5 4 90
+expectpar 5 5 15
+expectpar 5 6 70
+expectpar 5 7 105
+expectpar 5 8 63
+# ACID CLOUD
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 2
+expectpar 5 1 92
+expectpar 5 2 115
+expectpar 5 3 105
+expectpar 5 4 120
+expectpar 5 5 0
+expectpar 5 6 50
+expectpar 5 7 78
+expectpar 5 8 28
+# RAVE REED
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 1
+expectpar 5 1 25
+expectpar 5 2 65
+expectpar 5 3 15
+expectpar 5 4 115
+expectpar 5 5 0
+expectpar 5 6 60
+expectpar 5 7 100
+expectpar 5 8 35
+# ORBIT GLASS
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 2
+expectpar 5 1 9
+expectpar 5 2 75
+expectpar 5 3 90
+expectpar 5 4 127
+expectpar 5 5 0
+expectpar 5 6 75
+expectpar 5 7 20
+expectpar 5 8 65
+# ORBIT REED
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 1
+expectpar 5 1 6
+expectpar 5 2 65
+expectpar 5 3 10
+expectpar 5 4 105
+expectpar 5 5 6
+expectpar 5 6 70
+expectpar 5 7 95
+expectpar 5 8 28
+# ORBIT CHOIR
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 5
+expectpar 5 1 50
+expectpar 5 2 50
+expectpar 5 3 20
+expectpar 5 4 72
+expectpar 5 5 55
+expectpar 5 6 90
+expectpar 5 7 110
+expectpar 5 8 90
+# SQUAT SWARM
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 5
+expectpar 5 1 95
+expectpar 5 2 65
+expectpar 5 3 18
+expectpar 5 4 112
+expectpar 5 5 0
+expectpar 5 6 45
+expectpar 5 7 95
+expectpar 5 8 26
+# TEKNO FOG
+press SEL
+turn PRESET 1
+release SEL
+expectpar 5 0 5
+expectpar 5 1 85
+expectpar 5 2 110
+expectpar 5 3 95
+expectpar 5 4 75
+expectpar 5 5 15
+expectpar 5 6 85
+expectpar 5 7 90
+expectpar 5 8 48
+tap SEQ
+peakreset
+wav swarm.wav
+tap PLAY
+wait 3000
+wavstop
+expect peak_db_min -30
+tap PLAY
+tap SAVE
+tap SAVE
