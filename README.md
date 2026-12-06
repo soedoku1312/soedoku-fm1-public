@@ -8,7 +8,7 @@ An independent experimental firmware for the M-VAVE FM-1, built around undergrou
 
 <p align="center"><strong><a href="docs/SOEDOKU-MANUAL-EN.md">FIELD MANUAL / EN</a> · <a href="docs/HANDLEIDING-SOEDOKU.md">NL</a> · <a href="CHANGELOG.md">CHANGELOG</a> · <a href="https://github.com/soedoku1312/soedoku-fm1-public/releases">RELEASES</a></strong></p>
 
-> **DEV 0.25 / Experimental prerelease candidate.** All 38 host regression checks and seven SOEDOKU feature checks passed. This repository contains a clean source snapshot; physical hardware validation and final distribution review are not complete. Not an official M-VAVE release.
+> **DEV 0.25.1 / Experimental Hub compatibility prerelease.** Firmware identity: `FM-1_76332501`. 38 host regression checks passed. Installation and rollback via stock V15 reported successful. See release notes for limitations.
 
 [Website source / preview](docs/index.html) · [Report a bug](https://github.com/soedoku1312/soedoku-fm1-public/issues/new?template=bug-report.yml)
 

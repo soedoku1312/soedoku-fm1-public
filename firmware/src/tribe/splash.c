@@ -32,5 +32,5 @@ static void splash_static(void)
     lcd_fill(0,0,240,240,C_BLACK);
     splash_logo(0); splash_squares(0);
     draw_text_box(0,200,240,&FONT_S,"@SOEDOKU / HARDTEK LAB",RGB(255,66,85),1);
-    draw_text_box(0,218,240,&FONT_XS,"ORBIT X TRIBE  0.25",C_GRAY,1);
+    draw_text_box(0,218,240,&FONT_XS,"ORBIT X TRIBE  0.25.1",C_GRAY,1);
 }

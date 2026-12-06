@@ -2,6 +2,13 @@
 
 All versions listed here are experimental development snapshots, not separately published GitHub releases. The entries are reconstructed from the project development archives and describe the changes introduced at the time. Hardware compatibility is not guaranteed.
 
+## v0.25.1 — Hub compatibility
+- Dedicated firmware identity FM-1_76332501.
+- Updated version labels and Firmware Hub metadata.
+- All 38 host regression checks and package checks passed.
+- Loader, storage and audio engine code unchanged.
+- Stock V15 round-trip reported successful.
+
 ## v0.25 — Performance profiler
 - Reduce redundant render clears, unbound-track mixer work, repeated LFO glide math and duplicate output conversion; specialize active send loops.
 - GLO / SYSTEM: DSP V/M/O reports sequencer/voices, mixer/FX and master/output shares of the audio deadline in the busiest measured half of the preceding 32-half window. IRQ GAPS counts interrupt intervals over 1.5x nominal; not a definitive dropout counter.

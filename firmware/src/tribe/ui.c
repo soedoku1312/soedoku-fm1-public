@@ -1866,7 +1866,7 @@ static void draw_glo(void)
     cv_text(6,vc(&FONT_B,27,18),&FONT_B,GG_NAME[glo_group],C_HI);
     if(!n){
         text_c(120,vc(&FONT_M,49,25),&FONT_M,"SOEDOKU",C_HI);
-        text_c(120,vc(&FONT_XS,76,13),&FONT_XS,"DEV 0.25 / UNDERGROUND",C_WHITE);
+        text_c(120,vc(&FONT_XS,76,13),&FONT_XS,"DEV 0.25.1 / UNDERGROUND",C_WHITE);
         text_c(120,vc(&FONT_XS,92,12),&FONT_XS,"DIY TEKNO / TRIBE / ORBIT",C_GRAY);
         text_c(120,vc(&FONT_XS,106,12),&FONT_XS,"GPL-3.0 / EXPERIMENTAL",C_GRAY);
         text_c(120,vc(&FONT_XS,121,12),&FONT_XS,"GITHUB: SOEDOKU1312",C_GRAY);return;

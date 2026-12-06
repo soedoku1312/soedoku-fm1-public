@@ -1,6 +1,6 @@
-# Building SOEDOKU DEV 0.25
+# Building SOEDOKU DEV 0.25.1
 
-This project retains the upstream TRIBE build system. To reproduce the staged DEV 0.25 candidate, use `./build.sh` (without `--release`); the package identity is `FM-1_900`. The upstream release examples below are historical reference, not instructions for publishing SOEDOKU. Do not deploy the upstream installer or flash a bootloader as part of this update. See [the DEV 0.25 release notes](RELEASE-NOTES-0.25.md) for installation and risk warnings.
+This project retains the upstream TRIBE build system. To reproduce the DEV 0.25.1, use `./build.sh` (without `--release`); the package identity is `FM-1_76332501`. The upstream release examples below are historical reference, not instructions for publishing SOEDOKU. Do not deploy the upstream installer or flash a bootloader as part of this update. See [the DEV 0.25 release notes](RELEASE-NOTES-0.25.md) for installation and risk warnings.
 
 ## Upstream TRIBE build reference
 
