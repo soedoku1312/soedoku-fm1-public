@@ -21,8 +21,7 @@ Experimental prerelease for the M-VAVE FM-1.
 - Only 512 bytes of static RAM headroom remain.
 - Physical compatibility with both flash variants is not independently verified.
 - Installation from additional custom firmwares is not yet documented.
-- Original recording rights for the inherited ER-99 cymbal samples
-  remain subject to review.
+- The maker declares redistribution rights for the inherited ER-99 cymbal samples under GPL-3.0. Original recording provenance has not been independently confirmed.
 
 ## Installation
 Make a verified full-flash backup before installing.

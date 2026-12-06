@@ -1,10 +1,11 @@
 {
   "author": "SOEDOKU",
-  "what": "An experimental underground groovebox for hardtek, tribe and gabber. 10 tracks, 47 engine models, 144 factory presets, chord ARP, live performance FX and CPU diagnostics.",
+  "what": "My experimental underground groovebox for hardtek, tribe and gabber. Featuring 47 engine models, 144 factory presets, 10 tracks, live performance FX, chord ARP and experimental sound design.",
   "kinds": [
     "groove"
   ],
   "image": "docs/soedoku/performance-023.png",
   "color": "#FF394B",
-  "verify": "hub-4e88ab38"
+  "verify": "hub-4e88ab38",
+  "sounds": "licensed: ER-99 via 9W9 and TRIBE, GPL-3.0; original and GPL-licensed synthesized sounds and presets"
 }
