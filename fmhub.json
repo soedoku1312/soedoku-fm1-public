@@ -1,8 +1,9 @@
 {
-  "displayname": "SOEDOKU - ORBIT x TRIBE",
   "author": "SOEDOKU",
   "what": "An experimental underground groovebox for hardtek, tribe and gabber. 10 tracks, 47 engine models, 144 factory presets, chord ARP, live performance FX and CPU diagnostics.",
-  "kinds": ["groove"],
+  "kinds": [
+    "groove"
+  ],
   "image": "docs/soedoku/performance-023.png",
   "color": "#FF394B",
   "verify": "hub-4e88ab38"
